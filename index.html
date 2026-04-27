@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>部署別課題一覧</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+            background: #ffffff;
+            color: #37352f;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 24px;
+        }
+
+        /* ダークカード（課題サマリー） */
+        .problem-card {
+            background: #2c2c2c;
+            border-radius: 12px;
+            padding: 32px;
+            margin-bottom: 48px;
+        }
+
+        .problem-label {
+            color: #e03e3e;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            margin-bottom: 12px;
+        }
+
+        .problem-card h2 {
+            color: #ffffff;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 24px;
+        }
+
+        .tags-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .tag-item {
+            background: #404040;
+            color: #ffffff;
+            padding: 16px 20px;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            border-left: 4px solid #e03e3e;
+        }
+
+        .alert-box {
+            background: #c53030;
+            border-radius: 8px;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .alert-box .alert-title {
+            color: #ffd5d5;
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .alert-box .alert-desc {
+            color: rgba(255,255,255,0.8);
+            font-size: 0.9rem;
+        }
+
+        /* 詳細セクション */
+        .details-section {
+            padding: 0 8px;
+        }
+
+        .section-divider {
+            border: none;
+            border-top: 1px solid #e0e0e0;
+            margin: 40px 0;
+        }
+
+        .section-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 24px;
+            color: #1a1a1a;
+        }
+
+        .subsection {
+            margin-bottom: 40px;
+        }
+
+        .subsection h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: #1a1a1a;
+        }
+
+        .subsection p {
+            font-size: 0.95rem;
+            color: #4a4a4a;
+            margin-bottom: 12px;
+        }
+
+        .subsection .quote {
+            color: #6b6b6b;
+            padding-left: 16px;
+            border-left: 3px solid #e0e0e0;
+            margin: 16px 0;
+            font-size: 0.95rem;
+        }
+
+        .label {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 4px;
+            margin-bottom: 12px;
+        }
+
+        .label-situation {
+            background: #f0f0f0;
+            color: #555;
+        }
+
+        .label-proposal {
+            background: #e8f4fd;
+            color: #2383e2;
+        }
+
+        .label-cause {
+            background: #fef3e2;
+            color: #d9730d;
+        }
+
+        ul {
+            margin-left: 24px;
+            color: #4a4a4a;
+            font-size: 0.95rem;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+        }
+
+        .department-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 3px solid #1a1a1a;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- 営業部 -->
+        <h1 class="department-title">営業部</h1>
+        <div class="problem-card">
+            <div class="problem-label">PROBLEM</div>
+            <h2>営業成績に影響する3つの課題</h2>
+
+            <div class="tags-grid">
+                <div class="tag-item">保留率の高さ（基準をおいてないことも問題）</div>
+                <div class="tag-item">着座率の低さ（基準値はクリア）</div>
+                <div class="tag-item">成約率の分析不足（新メンバーが課題とはいうが...）</div>
+            </div>
+
+            <div class="alert-box">
+                <div class="alert-title">情報が分散している</div>
+            </div>
+        </div>
+
+        <!-- 詳細セクション -->
+        <div class="details-section">
+
+            <h3 class="section-title">保留率の問題</h3>
+
+            <div class="subsection">
+                <span class="label label-situation">現状</span>
+                <h4>保留率が高い</h4>
+                <p>営業部では保留率が高い水準にあることが課題とされています。</p>
+                <p>保留となった理由について、営業担当者からの報告が当てにならないと感じられており、正確な傾向や数値を把握しきれていないという管理面での問題も指摘されています。</p>
+            </div>
+
+            <hr class="section-divider">
+
+            <h3 class="section-title">着座率の問題</h3>
+
+            <div class="subsection">
+                <span class="label label-cause">課題</span>
+                <h4>返信遅れ・返信漏れ</h4>
+                <p>流入のトークを見ていると、返信が遅かったり返信が漏れているケースが散見されます。この点についてパトロールをしっかり行う必要があります。</p>
+            </div>
+
+            <hr class="section-divider">
+
+            <h3 class="section-title">成約率の分析</h3>
+
+            <div class="subsection">
+                <span class="label label-situation">現状</span>
+                <h4>誰が低いのか、なぜ低いのかの分析が必要</h4>
+                <p>新メンバーの成約率が低いと言われていますが、「新メンバー」という定義を含め、本当にみんなが低いのかという点はしっかり分析できていません。</p>
+                <p>実際、中堅メンバーでも取りこぼしているメンバーもいるため、新メンバーだから問題というわけではありません。誰が低いのか、なぜ低いのかの分析が必要です。</p>
+            </div>
+
+            <div class="subsection">
+                <span class="label label-proposal">検討施策</span>
+                <h4>ロープレ回数を増やす施策を実施中</h4>
+                <p>一旦、ロープレの回数を増やすという施策を行うので、ここは様子見の状況です。</p>
+            </div>
+
+        </div>
+
+        <!-- CS部 -->
+        <h1 class="department-title" style="margin-top: 80px;">CS部</h1>
+        <div class="problem-card">
+            <div class="problem-label">PROBLEM</div>
+            <h2>数値管理・KPI設計の課題</h2>
+
+            <div class="tags-grid">
+                <div class="tag-item">ヒューマンエラーが多い（クラス分けミス）</div>
+                <div class="tag-item">仮説ベースで動いている（数字を元に見れていない）</div>
+                <div class="tag-item">細かいKPIの共有ができていない</div>
+            </div>
+
+            <div class="alert-box">
+                <div class="alert-title">全員が数字を元に判断できる状態を目指す</div>
+                <div class="alert-desc">LINEチームのようにそれぞれに目標数値を置き、基準値を毎月達成できているかデータを取る</div>
+            </div>
+        </div>
+
+        <!-- CS部 詳細セクション -->
+        <div class="details-section">
+
+            <h3 class="section-title">ヒューマンエラーの問題</h3>
+
+            <div class="subsection">
+                <span class="label label-situation">現状</span>
+                <h4>クラス分けのミスが致命的</h4>
+                <p>ヒューマンエラーが多発しており、特にクラス分けのミスが致命的な問題となっています。</p>
+            </div>
+
+            <hr class="section-divider">
+
+            <h3 class="section-title">KPI設計の問題</h3>
+
+            <div class="subsection">
+                <span class="label label-situation">現状</span>
+                <h4>仮説ベースで動いている</h4>
+                <p>KPIと施策が紐づいておらず、仮説ベースで動いている印象が多いです。数字を元に見れるようになる必要があります。</p>
+            </div>
+
+            <div class="subsection">
+                <span class="label label-cause">課題</span>
+                <h4>細かいKPIの共有ができていない</h4>
+                <p>KGIが万垢達成率15%というものに置いているのは把握されていますが、細かいところのKPIの共有ができていません。</p>
+            </div>
+
+            <div class="subsection">
+                <span class="label label-proposal">目指す姿</span>
+                <h4>LINEチームのような数値管理</h4>
+                <p>LINEチームのようにそれぞれに目標数値をちゃんと置いて、基準値を毎月達成できているかというデータの取り方をしていきたいと考えています。</p>
+            </div>
+
+            <hr class="section-divider">
+
+            <!-- コーチングチーム -->
+            <div class="team-section">
+                <h3 class="section-title">コーチングチーム</h3>
+
+                <div class="subsection">
+                    <span class="label label-cause">課題</span>
+                    <h4>KPIを追える数値がない</h4>
+                    <ul>
+                        <li>ふうかさんのスタンスに関する課題</li>
+                        <li>アプリに関する課題</li>
+                        <li>KPIを追える数値がない</li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="section-divider">
+
+            <!-- サポマネチーム -->
+            <div class="team-section">
+                <h3 class="section-title">サポマネチーム</h3>
+
+                <div class="subsection">
+                    <span class="label label-cause">課題</span>
+                    <h4>KPIが作業ベースになっている</h4>
+                    <ul>
+                        <li>KPIに紐づいた施策が設計されていない</li>
+                        <li>質を上げる取り組みが必要</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- 人事部 -->
+        <h1 class="department-title" style="margin-top: 80px;">人事</h1>
+        <div class="problem-card">
+            <div class="problem-label">PROBLEM</div>
+            <h2>採用の質とフロー整備の課題</h2>
+
+            <div class="tags-grid">
+                <div class="tag-item">講師採用：数は担保できているが質が良くない</div>
+                <div class="tag-item">営業採用：マニュアルがなくフローがふわっとしている</div>
+                <div class="tag-item">人事基盤：兼任メンバーのみで専任がいない</div>
+            </div>
+
+            <div class="alert-box">
+                <div class="alert-title">優先度は講師採用 → 営業採用の順</div>
+                <div class="alert-desc">専任採用は優先度高くないが、ゆくゆくは社長室業務も人事で行える体制へ</div>
+            </div>
+        </div>
+
+        <!-- 人事部 詳細セクション -->
+        <div class="details-section">
+
+            <h3 class="section-title">講師採用の問題【優先度：高】</h3>
+
+            <div class="subsection">
+                <span class="label label-situation">現状</span>
+                <h4>数は担保できているが質が良くない</h4>
+                <p>講師の採用数は確保できているものの、質に課題があります。</p>
+            </div>
+
+            <div class="subsection">
+                <span class="label label-proposal">検討施策</span>
+                <h4>分析・アプローチの強化</h4>
+                <ul>
+                    <li>採用した講師の質を分析</li>
+                    <li>質を向上させるためのアプローチを検討</li>
+                </ul>
+            </div>
+
+            <hr class="section-divider">
+
+            <h3 class="section-title">営業採用の問題【優先度：中】</h3>
+
+            <div class="subsection">
+                <span class="label label-situation">現状</span>
+                <h4>マニュアルがなくフローがふわっとしている</h4>
+                <p>営業がメインで人事として動いていますが、マニュアルなどがないため、契約書が書けていなかったりふわっとしている部分があります。</p>
+            </div>
+
+            <hr class="section-divider">
+
+            <h3 class="section-title">人事基盤の問題【優先度：低】</h3>
+
+            <div class="subsection">
+                <span class="label label-situation">現状</span>
+                <h4>人事基盤がまだ弱い</h4>
+                <p>人事のメンバーが兼任しかいないため、専任をしっかり採用する必要があります。</p>
+                <p>ゆくゆくは社長室で今巻き取ってもらっている業務を、しっかりと人事でも行えるような体制を整えていきたいと考えています。</p>
+            </div>
+
+        </div>
+
+        <!-- マーケ部 -->
+        <h1 class="department-title" style="margin-top: 80px;">マーケ</h1>
+        <div class="problem-card">
+            <div class="problem-label">PROBLEM</div>
+            <h2>着座率とオートウェビナーの課題</h2>
+
+            <div class="tags-grid">
+                <div class="tag-item">勉強会の着座率が低い（特に夜の時間帯）</div>
+                <div class="tag-item">オートウェビナーの数値が全体的に悪い</div>
+            </div>
+
+            <div class="alert-box">
+                <div class="alert-title">オートウェビナーが鍵になる</div>
+                <div class="alert-desc">まだあまり回せていないが、今後の重要施策として位置づけ</div>
+            </div>
+        </div>
+
+        <!-- マーケ部 詳細セクション -->
+        <div class="details-section">
+
+            <h3 class="section-title">勉強会の着座率の問題</h3>
+
+            <div class="subsection">
+                <span class="label label-situation">現状</span>
+                <h4>着座率が低い（特に夜の時間帯）</h4>
+                <p>勉強会の着座率が低いことが課題です。特に夜の時間帯の着座率が低い状況にあります。</p>
+            </div>
+
+            <hr class="section-divider">
+
+            <h3 class="section-title">オートウェビナーの問題</h3>
+
+            <div class="subsection">
+                <span class="label label-situation">現状</span>
+                <h4>全体的に数値が悪い</h4>
+                <p>オートウェビナーの数値が全体的に悪い状況です。まだあまり回せていないという面もありますが、オートウェビナーが今後の鍵になってくると考えています。</p>
+            </div>
+
+        </div>
+
+        <!-- 講師マネージャー -->
+        <h1 class="department-title" style="margin-top: 80px;">講師マネージャー</h1>
+        <div class="problem-card">
+            <div class="problem-label">PROBLEM</div>
+            <h2>講師管理とデータ運用の課題</h2>
+
+            <div class="tags-grid">
+                <div class="tag-item">講師の成果が二極化している</div>
+                <div class="tag-item">稼働状況の把握ができていない</div>
+                <div class="tag-item">データ管理が分散・非効率</div>
+            </div>
+
+            <div class="alert-box">
+                <div class="alert-title">手作業依存でリソースを大きく消費</div>
+                <div class="alert-desc">データの二重登録を防ぐフロー整備が必要</div>
+            </div>
+        </div>
+
+        <!-- 講師マネージャー 詳細セクション -->
+        <div class="details-section">
+
+            <h3 class="section-title">講師の成果の二極化</h3>
+
+            <div class="subsection">
+                <span class="label label-situation">現状</span>
+                <h4>成果が大きい人と低い人で二極化</h4>
+                <p>ローンチにおいて、講師の成果が大きい人と低い人で二極化している現状があります。</p>
+                <p>また、現状で連絡が取れていない講師もおり、そうした講師への対応策を練って稼働人数を確保するための具体的な行動計画の策定が求められています。</p>
+            </div>
+
+            <hr class="section-divider">
+
+            <h3 class="section-title">データ管理の問題</h3>
+
+            <div class="subsection">
+                <span class="label label-situation">現状</span>
+                <h4>データが分散し手作業に依存</h4>
+                <p>現在、複数のシートで講師情報が管理されており、データが分散している状況です。</p>
+                <p>過去のデータ収集は手作業に依存している部分が多く、作業に人員（リソース）を大きく割かれてしまうことや、フロー整備が、非効率な管理体制がネックとなっています。</p>
+            </div>
+
+        </div>
+
+    </div>
+</body>
+</html>
